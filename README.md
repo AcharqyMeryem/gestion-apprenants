@@ -1,4 +1,4 @@
-# Gestion des apprenants
+# Plateforme de gestion des apprenants
 
 Application web TP Git et DevOps.
 
@@ -7,5 +7,3 @@ Application web TP Git et DevOps.
 - Affichage d'un message
 - Interface HTML et CSS
 - Interaction JavaScript
-
-# Application de gestion universitaire
